@@ -13,7 +13,7 @@ public class ShimmyAlternatorTrigger : MonoBehaviour
             PlayerControls playerControls = otherGameObject.GetComponent<PlayerControls>();
             playerControls.canAlternateShimmyDirection = true;
             playerControls.shimmyAlternatorCenter = transform.position;
-            hudText.SetText("Choose a direction");
+            if (hudText) hudText.SetText("Choose a direction");
         }
     }
 
@@ -24,7 +24,7 @@ public class ShimmyAlternatorTrigger : MonoBehaviour
         {
             PlayerControls playerControls = otherGameObject.GetComponent<PlayerControls>();
             playerControls.canAlternateShimmyDirection = false;
-            hudText.SetText("");
+            if (hudText) hudText.SetText("");
         }
     }
 }
